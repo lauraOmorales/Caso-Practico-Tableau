@@ -1,8 +1,13 @@
 # Dashboard de Recursos Humanos - SRL
 
+## Vista previa del Dashboard
+
+![Dashboard](dashboard.png)
+
 ## Descripción
 
 Este proyecto presenta un dashboard interactivo desarrollado en Tableau Public utilizando información del personal de la empresa SRL. El propósito es analizar indicadores relevantes del área de Recursos Humanos mediante visualizaciones dinámicas que faciliten la interpretación de los datos y apoyen la toma de decisiones.
+
 
 ## Objetivo
 
